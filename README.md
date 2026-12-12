@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ahmet Evci 👋
 
-<!--
-**ahmetevcii/ahmetevcii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science and Analytics student from Turkey. I'm learning in public and sharing notes on machine learning, deep learning and high performance computing (HPC).
 
-Here are some ideas to get you started:
+## Links
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📝 Blog: [ahmetevcii.github.io](https://ahmetevcii.github.io)
+- 💼 LinkedIn: [Ahmet Evci](https://www.linkedin.com/in/ahmet-evci-473137248/)
+- 🐦 X: [@ahmetevc1_](https://x.com/ahmetevc1_)
+- 📧 Email: ahmetevci899@gmail.com
+
+## What I'm working on
+
+- Harvard CS50 and learning C
+- Deep learning courses (MIT, fast.ai)
+- Small data science projects, written up on my blog
+
+## Projects
+
+- [Netflix Content Analysis](https://github.com/ahmetevcii/netflix-analizi): exploratory analysis of Netflix movies and TV shows with R and the tidyverse
